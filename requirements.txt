@@ -1,0 +1,11 @@
+
+pymupdf
+pytesseract
+Pillow
+sentence-transformers
+faiss-cpu
+numpy
+streamlit
+requests
+google-genai
+python-dotenv
